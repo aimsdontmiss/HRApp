@@ -1,0 +1,23 @@
+@HRApp_HostAddress = http://localhost:5090
+
+GET {{HRApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+POST https://localhost:7134/employee/add
+Content-Type: application/json
+
+{
+  "firstName": "Dan",
+  "lastName": "Crenshaw",
+  "employeeType": 1,
+  "hours": 40,
+  "wage": 19.00
+}
+
+###
+
+GET https://localhost:7134/employee/7f4e7ba7-c111-4a02-bb01-8329b0c4977d
+Content-Type: application/json
+
