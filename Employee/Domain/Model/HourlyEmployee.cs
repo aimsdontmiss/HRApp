@@ -5,7 +5,7 @@ using System.Text;
 namespace HRApp.EmployeeCore.Domain.Model
 {
     // HourlyEmployee class that extends Employee
-    public class HourlyEmployee : Employee
+    public class HourlyEmployee : BaseEmployee
     {
         // fields
         private int _hours;     // hours worked for the week

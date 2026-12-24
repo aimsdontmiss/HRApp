@@ -10,7 +10,7 @@ namespace HRApp.EmployeeCore.Domain.Model
     }
 
     // Employee abstract base class
-    public abstract class Employee
+    public abstract class BaseEmployee
     {
         // private fields
         private Guid _employeeId;
@@ -46,7 +46,7 @@ namespace HRApp.EmployeeCore.Domain.Model
 
 
         //constructor
-        public Employee(EmployeeType empType, string firstName, string lastName)
+        public BaseEmployee(EmployeeType empType, string firstName, string lastName)
         {
             EmployeeId = Guid.NewGuid();
             EmpType = empType;

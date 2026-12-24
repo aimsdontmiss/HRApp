@@ -21,10 +21,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="PayrollCore\Application\" />
-    <Folder Include="PayrollCore\Domain\" />
-    <Folder Include="PayrollCore\Infrastructure\" />
-    <Folder Include="PayrollCore\Presentation\" />
+    <Folder Include="Payroll\Application\" />
+    <Folder Include="Payroll\Domain\" />
+    <Folder Include="Payroll\Infrastructure\" />
+    <Folder Include="Payroll\Presentation\" />
   </ItemGroup>
 
 </Project>

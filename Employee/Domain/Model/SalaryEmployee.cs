@@ -5,7 +5,7 @@ using System.Text;
 namespace HRApp.EmployeeCore.Domain.Model
 {
     // SalariedEmployee class that extends Employee
-    public class SalaryEmployee : Employee
+    public class SalaryEmployee : BaseEmployee
     {
         // field
         private double _weeklySalary;

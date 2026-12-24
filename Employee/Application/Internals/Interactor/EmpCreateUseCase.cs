@@ -16,7 +16,7 @@ namespace HRApp.EmployeeCore.Application.Internals.Interactor
 
         public async Task<Guid> Execute(CreateEmpCommand cmd)
         {
-            Employee emp;
+            BaseEmployee emp;
 
             switch (cmd.EmployeeType)
             {
