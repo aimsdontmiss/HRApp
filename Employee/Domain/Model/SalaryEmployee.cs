@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace HRApp.EmployeeCore.Domain.Model
+namespace HRApp.Employee.Domain.Model
 {
     // SalariedEmployee class that extends Employee
     public class SalaryEmployee : BaseEmployee

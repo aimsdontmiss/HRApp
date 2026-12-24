@@ -1,7 +1,7 @@
-﻿using HRApp.EmployeeCore.Application.Internals.Query;
-using HRApp.EmployeeCore.Domain.Model;
+﻿using HRApp.Employee.Application.Internals.Query;
+using HRApp.Employee.Domain.Model;
 
-namespace HRApp.EmployeeCore.Domain.Port
+namespace HRApp.Employee.Domain.Port
 {
     public interface IEmployeeRepoPort
     {

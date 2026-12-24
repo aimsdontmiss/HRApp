@@ -9,11 +9,11 @@ POST https://localhost:7134/employee/add
 Content-Type: application/json
 
 {
-  "firstName": "Dan",
-  "lastName": "Crenshaw",
+  "firstName": "Victoria",
+  "lastName": "Guerrero",
   "employeeType": 1,
   "hours": 40,
-  "wage": 19.00
+  "wage": 67.00
 }
 
 ###
@@ -21,3 +21,12 @@ Content-Type: application/json
 GET https://localhost:7134/employee/7f4e7ba7-c111-4a02-bb01-8329b0c4977d
 Content-Type: application/json
 
+###
+
+DELETE https://localhost:7134/employee/delete
+Content-Type: application/json
+Accept: application/json
+
+{
+  "employeeId": "6dc29417-12a4-4534-9212-22f690f1d8f1"
+}

@@ -1,6 +1,6 @@
-﻿using HRApp.EmployeeCore.Domain.Model;
+﻿using HRApp.Employee.Domain.Model;
 
-namespace HRApp.EmployeeCore.Application.Internals.Command
+namespace HRApp.Employee.Application.Internals.Command
 {
     public record CreateEmpCommand(
         string FirstName,

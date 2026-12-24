@@ -1,12 +1,12 @@
-﻿using HRApp.EmployeeCore.Application.Internals.Query;
-using HRApp.EmployeeCore.Domain.Model;
-using HRApp.EmployeeCore.Domain.Port;
-using HRApp.EmployeeCore.Infrastructure.Persistence;
+﻿using HRApp.Employee.Application.Internals.Query;
+using HRApp.Employee.Domain.Model;
+using HRApp.Employee.Domain.Port;
+using HRApp.Employee.Infrastructure.Persistence;
 using Microsoft.EntityFrameworkCore;
 
 
 
-namespace HRApp.EmployeeCore.Infrastructure.Adapter
+namespace HRApp.Employee.Infrastructure.Adapter
 {
     public class EmployeeRepoAdapter : IEmployeeRepoPort
     {
@@ -17,6 +17,8 @@ namespace HRApp.EmployeeCore.Infrastructure.Adapter
         public async Task DeleteEmployee(BaseEmployee employee)
         {
             _dbContext.Employees.Remove(employee);
+
+            await _dbContext.SaveChangesAsync();
         }
 
         public Task<BaseEmployee?> GetEmployee(FindEmpByIdQuery id)
@@ -30,18 +32,16 @@ namespace HRApp.EmployeeCore.Infrastructure.Adapter
             return _dbContext.Employees.ToListAsync();
         }
 
-        public Task SaveEmployee(BaseEmployee employee)
+        public async Task SaveEmployee(BaseEmployee employee)
         {
             if (employee == null)
                 throw new ArgumentNullException(nameof(employee));
 
             _dbContext.Employees.Add(employee);
 
-            _dbContext.SaveChangesAsync();
+            await _dbContext.SaveChangesAsync();
 
             Console.WriteLine("Employee successfully saved!!!");
-
-            return Task.CompletedTask;
         }
 
         

@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace HRApp.EmployeeCore.Domain.Model
+namespace HRApp.Employee.Domain.Model
 {
     // HourlyEmployee class that extends Employee
     public class HourlyEmployee : BaseEmployee
@@ -56,7 +56,7 @@ namespace HRApp.EmployeeCore.Domain.Model
             if (Hours <= 40)
                 return Hours * Wage;
             else
-                return (40 * Wage) + ((Hours - 40) * Wage * 1.5);
+                return (40 * Wage) + ((Hours - 40) * Wage * 1.5);   // **OVERTIME logic
         }
 
 

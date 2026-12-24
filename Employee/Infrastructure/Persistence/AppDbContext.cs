@@ -1,8 +1,8 @@
-﻿using HRApp.EmployeeCore.Domain.Model;
+﻿using HRApp.Employee.Domain.Model;
 using Microsoft.EntityFrameworkCore;
 using System.ComponentModel.DataAnnotations;
 
-namespace HRApp.EmployeeCore.Infrastructure.Persistence
+namespace HRApp.Employee.Infrastructure.Persistence
 {
     public class AppDbContext : DbContext
     {

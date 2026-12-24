@@ -1,18 +1,18 @@
-﻿using HRApp.EmployeeCore.Application.Api.Dto;
-using HRApp.EmployeeCore.Domain.Model;
-using HRApp.EmployeeCore.Domain.Port;
+﻿using HRApp.Employee.Application.Api.Dto;
+using HRApp.Employee.Domain.Model;
+using HRApp.Employee.Domain.Port;
 using Microsoft.EntityFrameworkCore;
 
 
-namespace HRApp.EmployeeCore.Application.Internals.Interactor
+namespace HRApp.Employee.Application.Internals.Interactor
 {
     public class EmpListUseCase
     {
-        private readonly IEmployeeRepoPort employeeRepo;
+        private readonly IEmployeeRepoPort _employeeRepo;
 
         public EmpListUseCase(IEmployeeRepoPort employeeRepo)
         {
-            this.employeeRepo = employeeRepo;
+            this._employeeRepo = employeeRepo;
         }
 
         //public async Task<List<BaseEmployee>> Execute()
@@ -22,10 +22,11 @@ namespace HRApp.EmployeeCore.Application.Internals.Interactor
 
         public async Task<List<IEmployeeDto>> Execute()
         {
-            var employees = await employeeRepo.GetEmployees();
+            var employees = await _employeeRepo.GetEmployees();
 
             return employees
                 .Select(employee => EmployeeDtoMapper.Handle(employee))
+                .OrderBy(employee => employee.EmpName.LastName)
                 .ToList();
         }
     }

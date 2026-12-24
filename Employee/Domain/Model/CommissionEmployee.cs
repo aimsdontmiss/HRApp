@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace HRApp.EmployeeCore.Domain.Model
+namespace HRApp.Employee.Domain.Model
 {
     // CommissionEmployee class that extends Employee
     public class CommissionEmployee : BaseEmployee
@@ -68,6 +68,16 @@ namespace HRApp.EmployeeCore.Domain.Model
         {
             return GrossSales * CommissionRate;
         }
+
+        // Factory method - to ensure valid inputs on creation
+        //public void Create(
+        //    string firstName,
+        //    string lastName,
+        //    double grossSales,
+        //    double commissionRate)
+        //{
+        //    if (firstName.Length > 25 || firstName.)
+        //}
 
 
         // return string representation of CommissionEmployee object

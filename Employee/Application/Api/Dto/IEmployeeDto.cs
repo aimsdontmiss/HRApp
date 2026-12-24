@@ -1,13 +1,12 @@
 ﻿using System.Text.Json.Serialization;
 
-namespace HRApp.EmployeeCore.Application.Api.Dto
+namespace HRApp.Employee.Application.Api.Dto
 {
     public readonly record struct EmployeeName
     {
         public string FirstName { get; }
         public string LastName { get; }
 
-        public string FullName => $"{FirstName} {LastName}";
         public string DisplayName => $"{LastName}, {FirstName}";
 
         public EmployeeName(string firstName, string lastName)
@@ -27,12 +26,14 @@ namespace HRApp.EmployeeCore.Application.Api.Dto
     {
         Guid EmpId { get; }
         EmployeeName EmpName { get; }
+        double Earnings { get; }
 
     }
 
     public sealed record CommissionEmployeeDto(
         Guid EmpId,
         EmployeeName EmpName,
+        double Earnings,
         double GrossSales,
         double CommissionRate
     ) : IEmployeeDto;
@@ -40,6 +41,7 @@ namespace HRApp.EmployeeCore.Application.Api.Dto
     public sealed record HourlyEmployeeDto(
         Guid EmpId,
         EmployeeName EmpName,
+        double Earnings,
         int Hours,
         double Wage
     ) : IEmployeeDto;
@@ -47,12 +49,14 @@ namespace HRApp.EmployeeCore.Application.Api.Dto
     public sealed record SalaryEmployeeDto(
         Guid EmpId,
         EmployeeName EmpName,
+        double Earnings,
         double WeeklySalary
     ) : IEmployeeDto;
 
     public sealed record SalaryPlusCommissionEmployeeDto(
         Guid EmpId,
         EmployeeName EmpName,
+        double Earnings,
         double GrossSales,
         double CommissionRate,
         double Salary

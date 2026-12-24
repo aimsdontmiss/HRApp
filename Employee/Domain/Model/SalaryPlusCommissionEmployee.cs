@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace HRApp.EmployeeCore.Domain.Model
+namespace HRApp.Employee.Domain.Model
 {
     // SalaryPlusCommissionEmployee class that extends CommissionEmployee
     public class SalaryPlusCommissionEmployee : CommissionEmployee

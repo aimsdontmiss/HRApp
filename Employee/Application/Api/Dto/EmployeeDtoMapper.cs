@@ -1,6 +1,6 @@
-﻿using HRApp.EmployeeCore.Domain.Model;
+﻿using HRApp.Employee.Domain.Model;
 
-namespace HRApp.EmployeeCore.Application.Api.Dto
+namespace HRApp.Employee.Application.Api.Dto
 {
     public class EmployeeDtoMapper
     {
@@ -12,6 +12,7 @@ namespace HRApp.EmployeeCore.Application.Api.Dto
                     return new SalaryPlusCommissionEmployeeDto(
                         e.EmployeeId,
                         new EmployeeName(e.FirstName, e.LastName),
+                        e.Earnings(),
                         e.GrossSales,
                         e.CommissionRate,
                         e.Salary
@@ -21,6 +22,7 @@ namespace HRApp.EmployeeCore.Application.Api.Dto
                     return new CommissionEmployeeDto(
                         e.EmployeeId,
                         new EmployeeName(e.FirstName, e.LastName),
+                        e.Earnings(),
                         e.GrossSales,
                         e.CommissionRate
                     );
@@ -29,6 +31,7 @@ namespace HRApp.EmployeeCore.Application.Api.Dto
                     return new HourlyEmployeeDto(
                         e.EmployeeId,
                         new EmployeeName(e.FirstName, e.LastName),
+                        e.Earnings(),
                         e.Hours,
                         e.Wage
                     );
@@ -37,6 +40,7 @@ namespace HRApp.EmployeeCore.Application.Api.Dto
                     return new SalaryEmployeeDto(
                         e.EmployeeId,
                         new EmployeeName(e.FirstName, e.LastName),
+                        e.Earnings(),
                         e.WeeklySalary
                     );
 

@@ -1,9 +1,9 @@
-﻿using HRApp.EmployeeCore.Application.Api.Dto;
-using HRApp.EmployeeCore.Application.Internals.Query;
-using HRApp.EmployeeCore.Domain.Model;
-using HRApp.EmployeeCore.Domain.Port;
+﻿using HRApp.Employee.Application.Api.Dto;
+using HRApp.Employee.Application.Internals.Query;
+using HRApp.Employee.Domain.Model;
+using HRApp.Employee.Domain.Port;
 
-namespace HRApp.EmployeeCore.Application.Internals.Interactor
+namespace HRApp.Employee.Application.Internals.Interactor
 {
     public class EmpFindByIdUseCase
     {

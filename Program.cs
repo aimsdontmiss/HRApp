@@ -1,10 +1,10 @@
-using HRApp.EmployeeCore.Domain;
-using HRApp.EmployeeCore.Domain.Model;
-using HRApp.EmployeeCore.Application.Internals.Interactor;
-using HRApp.EmployeeCore.Domain.Port;
-using HRApp.EmployeeCore.Infrastructure.Adapter;
-using HRApp.EmployeeCore.Infrastructure.Persistence;
-using HRApp.EmployeeCore.Presentation;
+using HRApp.Employee.Domain;
+using HRApp.Employee.Domain.Model;
+using HRApp.Employee.Application.Internals.Interactor;
+using HRApp.Employee.Domain.Port;
+using HRApp.Employee.Infrastructure.Adapter;
+using HRApp.Employee.Infrastructure.Persistence;
+using HRApp.Employee.Presentation;
 using Microsoft.EntityFrameworkCore;
 
 
@@ -40,6 +40,7 @@ namespace HRApp
             builder.Services.AddScoped<EmpListUseCase>();
             builder.Services.AddScoped<EmpFindByIdUseCase>();
             builder.Services.AddScoped<EmpCreateUseCase>();
+            builder.Services.AddScoped<EmpDeleteUseCase>();
 
             // PayrollCore
 
