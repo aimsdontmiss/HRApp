@@ -6,7 +6,7 @@ HRApp aims to provide a foundation for managing employee information, employment
 
 ## Overview
 
-The project currently focuses on **EmployeeCore**, the foundational capability responsible for employee management.
+The project currently focuses on the **Employee** module, the foundational capability responsible for employee management.
 
 The employee domain supports multiple compensation-based employee types, each with its own earnings calculation and business rules.
 
